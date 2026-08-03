@@ -1,27 +1,36 @@
- # Environment
- .env
- 
- # Data
- data/chroma_db/
- data/kegg_pathways.json
- data/raw_kb.json
- data/ssc04020.txt
- 
- # Python
- __pycache__/
- *.pyc
- .venv/
- 
- # IDE
- .vscode/
- .idea/
- 
- # OS
- Thumbs.db
- .DS_Store
- 
- # Temp scripts
- _fix_*.py
- _update_*.py
- _recreate*.py
- temp_script.py
+# Environment
+.env
+
+# Data
+data/chroma_db/
+data/kegg_pathways.json
+data/raw_kb.json
+data/ssc04020.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp scripts
+_fix*.py
+_update_*.py
+_recreate*.py
+temp_script.py
+_write_retriever.py
+
+# 评估测试结果与缓存（不上传）
+eval/results/
+eval/__pycache__/
+
+# 临时放置的未开发完毕目录（不上传）
+annovar/
+位点寻找/
