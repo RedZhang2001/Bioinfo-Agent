@@ -1,0 +1,441 @@
+[
+  {
+    "id": "eng_exact_01",
+    "query": "axon guidance",
+    "relevant_ids": [
+      "GO:0007411",
+      "ssc04360"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_02",
+    "query": "calcium signaling pathway",
+    "relevant_ids": [
+      "ssc04020"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_03",
+    "query": "insulin secretion",
+    "relevant_ids": [
+      "ssc04911"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_04",
+    "query": "purine metabolism",
+    "relevant_ids": [
+      "ssc00230"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_05",
+    "query": "focal adhesion",
+    "relevant_ids": [
+      "ssc04510"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_06",
+    "query": "cell-cell adhesion",
+    "relevant_ids": [
+      "GO:0098609",
+      "GO:0007156",
+      "GO:0016339"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_07",
+    "query": "nervous system development",
+    "relevant_ids": [
+      "GO:0007399"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_08",
+    "query": "brain development",
+    "relevant_ids": [
+      "GO:0007420",
+      "GO:0007417"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_09",
+    "query": "endocytosis",
+    "relevant_ids": [
+      "GO:0006897"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_exact_10",
+    "query": "protein phosphorylation",
+    "relevant_ids": [
+      "GO:0006468"
+    ],
+    "category": "english_exact"
+  },
+  {
+    "id": "eng_semantic_11",
+    "query": "pathways that control cell movement and attachment",
+    "relevant_ids": [
+      "ssc04510",
+      "GO:0015629",
+      "GO:0008360"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_12",
+    "query": "how neurons communicate with each other",
+    "relevant_ids": [
+      "GO:0035249",
+      "GO:0050804",
+      "ssc04724",
+      "GO:0007411"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_13",
+    "query": "heart muscle cell signaling mechanisms",
+    "relevant_ids": [
+      "ssc04261",
+      "ssc04020",
+      "ssc04820"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_14",
+    "query": "biological processes involved in learning",
+    "relevant_ids": [
+      "GO:0007612",
+      "ssc04720"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_15",
+    "query": "cell death and survival pathways",
+    "relevant_ids": [
+      "GO:0008283"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_16",
+    "query": "mechanisms of hormone secretion",
+    "relevant_ids": [
+      "ssc04911",
+      "GO:0006897"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_17",
+    "query": "processes related to kidney function",
+    "relevant_ids": [
+      "GO:0001822",
+      "ssc04961"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_18",
+    "query": "energy metabolism pathways",
+    "relevant_ids": [
+      "ssc00230"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_19",
+    "query": "signaling cascades involving calcium ions",
+    "relevant_ids": [
+      "ssc04020",
+      "ssc04961",
+      "ssc04261"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "eng_semantic_20",
+    "query": "cellular structure and support mechanisms",
+    "relevant_ids": [
+      "ssc04510",
+      "ssc04820",
+      "GO:0015629"
+    ],
+    "category": "english_semantic"
+  },
+  {
+    "id": "chinese_21",
+    "query": "轴突导向通路",
+    "relevant_ids": [
+      "GO:0007411",
+      "ssc04360"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_22",
+    "query": "钙离子信号通路",
+    "relevant_ids": [
+      "ssc04020",
+      "ssc04961"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_23",
+    "query": "胰岛素分泌机制",
+    "relevant_ids": [
+      "ssc04911"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_24",
+    "query": "细胞粘附相关过程",
+    "relevant_ids": [
+      "GO:0098609",
+      "GO:0007156",
+      "GO:0016339"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_25",
+    "query": "神经系统发育相关条目",
+    "relevant_ids": [
+      "GO:0007399",
+      "GO:0007420",
+      "GO:0007417"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_26",
+    "query": "学习与记忆的生物学机制",
+    "relevant_ids": [
+      "GO:0007612",
+      "ssc04720"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_27",
+    "query": "肌肉细胞中的信号传导",
+    "relevant_ids": [
+      "ssc04820",
+      "ssc04261",
+      "ssc04020"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_28",
+    "query": "嘌呤代谢和cGMP信号",
+    "relevant_ids": [
+      "ssc00230",
+      "ssc04022"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_29",
+    "query": "肾脏发育和细胞增殖",
+    "relevant_ids": [
+      "GO:0001822",
+      "GO:0008283"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "chinese_30",
+    "query": "突触传递相关通路",
+    "relevant_ids": [
+      "GO:0035249",
+      "GO:0050808",
+      "ssc04724"
+    ],
+    "category": "chinese"
+  },
+  {
+    "id": "multi_31",
+    "query": "KEGG pathways related to calcium signaling in the heart",
+    "relevant_ids": [
+      "ssc04020",
+      "ssc04261"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_32",
+    "query": "GO terms for axon guidance and nervous system development",
+    "relevant_ids": [
+      "GO:0007411",
+      "GO:0007399",
+      "GO:0007420",
+      "GO:0007417"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_33",
+    "query": "find KEGG insulin secretion and related GO terms",
+    "relevant_ids": [
+      "ssc04911",
+      "GO:0006897"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_34",
+    "query": "cell adhesion both KEGG and GO",
+    "relevant_ids": [
+      "ssc04510",
+      "GO:0098609",
+      "GO:0007156",
+      "GO:0016339"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_35",
+    "query": "synaptic transmission GO terms and KEGG pathways",
+    "relevant_ids": [
+      "GO:0035249",
+      "GO:0050804",
+      "ssc04724"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_36",
+    "query": "cAMP and cGMP signaling pathways",
+    "relevant_ids": [
+      "ssc04022",
+      "GO:0001975"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_37",
+    "query": "muscle development and cytoskeleton KEGG",
+    "relevant_ids": [
+      "ssc04820",
+      "ssc04510"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_38",
+    "query": "brain development and neuron migration GO",
+    "relevant_ids": [
+      "GO:0007420",
+      "GO:0007417",
+      "GO:0001764"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_39",
+    "query": "KEGG pathways for endocrine system",
+    "relevant_ids": [
+      "ssc04911",
+      "ssc04961"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "multi_40",
+    "query": "GO:0007411 and related KEGG pathways",
+    "relevant_ids": [
+      "GO:0007411",
+      "ssc04360"
+    ],
+    "category": "multi_intent"
+  },
+  {
+    "id": "id_exact_41",
+    "query": "GO:0007411",
+    "relevant_ids": [
+      "GO:0007411"
+    ],
+    "category": "id_exact"
+  },
+  {
+    "id": "id_exact_42",
+    "query": "ssc04020",
+    "relevant_ids": [
+      "ssc04020"
+    ],
+    "category": "id_exact"
+  },
+  {
+    "id": "id_exact_43",
+    "query": "GO:0007612 and ssc04720",
+    "relevant_ids": [
+      "GO:0007612",
+      "ssc04720"
+    ],
+    "category": "id_exact"
+  },
+  {
+    "id": "id_exact_44",
+    "query": "ssc04360 axon guidance",
+    "relevant_ids": [
+      "ssc04360",
+      "GO:0007411"
+    ],
+    "category": "id_exact"
+  },
+  {
+    "id": "id_exact_45",
+    "query": "GO:0006468",
+    "relevant_ids": [
+      "GO:0006468"
+    ],
+    "category": "id_exact"
+  },
+  {
+    "id": "negative_46",
+    "query": "photosynthesis in pigs",
+    "relevant_ids": [],
+    "category": "negative"
+  },
+  {
+    "id": "negative_47",
+    "query": "Wnt signaling pathway",
+    "relevant_ids": [],
+    "category": "negative"
+  },
+  {
+    "id": "negative_48",
+    "query": "p53 tumor suppressor mechanism",
+    "relevant_ids": [],
+    "category": "negative"
+  },
+  {
+    "id": "negative_49",
+    "query": "apoptosis pathways",
+    "relevant_ids": [],
+    "category": "negative"
+  },
+  {
+    "id": "negative_50",
+    "query": "DNA replication machinery",
+    "relevant_ids": [],
+    "category": "negative"
+  }
+]
