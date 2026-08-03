@@ -1,0 +1,27 @@
+ # Environment
+ .env
+ 
+ # Data
+ data/chroma_db/
+ data/kegg_pathways.json
+ data/raw_kb.json
+ data/ssc04020.txt
+ 
+ # Python
+ __pycache__/
+ *.pyc
+ .venv/
+ 
+ # IDE
+ .vscode/
+ .idea/
+ 
+ # OS
+ Thumbs.db
+ .DS_Store
+ 
+ # Temp scripts
+ _fix_*.py
+ _update_*.py
+ _recreate*.py
+ temp_script.py
